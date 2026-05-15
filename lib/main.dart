@@ -14,6 +14,7 @@ class MyApp extends StatefulWidget {
 
 class _MyAppState extends State<MyApp> {
   final List<Widget> _pages = [DashboardPage(), ProfilePage()];
+
   var currentPage = 0;
 
   @override
@@ -30,13 +31,14 @@ class _MyAppState extends State<MyApp> {
           currentIndex: currentPage,
           onTap: (i) => setState(() => currentPage = i),
           items: [
-            // Beranda
+            //Beranda
             SalomonBottomBarItem(
               icon: Icon(Icons.home),
               title: Text('Beranda'),
               selectedColor: Colors.blue,
             ),
-            // Profile
+
+            //Profile
             SalomonBottomBarItem(
               icon: Icon(Icons.person),
               title: Text('Profile'),

@@ -36,7 +36,7 @@ class _FormCheckboxExampleState extends State<CheckboxPage> {
     return Scaffold(
       backgroundColor: Colors.grey.shade100,
       appBar: AppBar(
-        backgroundColor: Colors.lightGreenAccent,
+        backgroundColor: const Color.fromARGB(255, 255, 89, 241),
         title: Text(
           'Form dengan Checkbox',
           style: TextStyle(fontWeight: FontWeight.bold, letterSpacing: 1),

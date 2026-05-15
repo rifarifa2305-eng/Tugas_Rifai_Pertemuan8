@@ -12,15 +12,15 @@ class ProfilePage extends StatefulWidget {
 
 class _ProfilePageState extends State<ProfilePage> {
   // Data profil
-  String name = 'Rifai Gonjalez';
+  String name = 'Syaiful Rifai';
   String bio =
       'Mahasiswa Sistem Informasi yang memiliki minat dan fokus dalam bidang Mobile Programming.'
       'Memiliki kemampuan dalam pengembangan aplikasi mobile menggunakan Flutter serta memahami dasar-dasar UI/UX, integrasi API, dan manajemen data.'
       'Aktif belajar dan mengembangkan proyek aplikasi untuk meningkatkan keterampilan teknis.';
   String location = 'Jakarta, Indonesia';
   String email = 'rifarifa2305@gmail.com';
-  String phone = '+62 81389789822';
-  String birthday = '23 Mei 1998';
+  String phone = '04SIFE007';
+  String birthday = '241011701441';
   String occupation = 'Mobile Programmer at Universitas Pamulang';
 
   // Support both network URL and local file
@@ -78,10 +78,7 @@ class _ProfilePageState extends State<ProfilePage> {
                   children: [
                     Opacity(
                       opacity: 0.9,
-                      child: Image.network(
-                        'https://images.unsplash.com/photo-1532274402911-5a369e4c4bb5?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
-                        fit: BoxFit.cover,
-                      ),
+                      child: Image.network('Tampan2.jpeg', fit: BoxFit.cover),
                     ),
                     Column(
                       mainAxisAlignment: MainAxisAlignment.center,
@@ -224,8 +221,8 @@ class _ProfilePageState extends State<ProfilePage> {
                     ),
                     const SizedBox(height: 16),
                     _buildInfoRow(Icons.email, email),
-                    _buildInfoRow(Icons.phone, phone),
-                    _buildInfoRow(Icons.cake, birthday),
+                    _buildInfoRow(Icons.class_, phone),
+                    _buildInfoRow(Icons.badge, birthday),
                     _buildInfoRow(Icons.work, occupation),
                     const SizedBox(height: 32),
 
@@ -323,9 +320,7 @@ class _ProfilePageState extends State<ProfilePage> {
     } else if (avatarUrl != null && avatarUrl!.isNotEmpty) {
       return NetworkImage(avatarUrl!);
     } else {
-      return const NetworkImage(
-        'https://images.unsplash.com/photo-1452570053594-1b985d6ea890?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
-      );
+      return const NetworkImage('Tampan4.jpeg');
     }
   }
 

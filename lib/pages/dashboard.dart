@@ -1,11 +1,41 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_application_1/pertemuan/pertemuan6.dart';
+// Pastikan import file pertemuan 1 sampai 4 disesuaikan dengan nama file kamu
+import 'package:flutter_application_1/pertemuan/pertemuan1.dart';
+import 'package:flutter_application_1/pertemuan/pertemuan2.dart';
+import 'package:flutter_application_1/pertemuan/pertemuan3.dart';
+import 'package:flutter_application_1/pertemuan/pertemuan4.dart';
 import 'package:flutter_application_1/pertemuan/pertemuan5.dart';
-import 'package:flutter_application_1/pertemuan/pertemuan7.dart';
-import 'package:flutter_application_1/pertemuan/pertemuan8.dart';
+import 'package:flutter_application_1/pertemuan/pertemuan6.dart'; // CheckboxPage
+import 'package:flutter_application_1/pertemuan/pertemuan7.dart'; // RadioButtonPage
+import 'package:flutter_application_1/pertemuan/pertemuan8.dart'; // AutocompleteSpinnerPage
 
 class DashboardPage extends StatelessWidget {
   final List<Map<String, dynamic>> menuItems = [
+    {
+      "title": "Pertemuan 1",
+      "icon": Icons.auto_stories,
+      "color": Colors.red,
+      "page": Pertemuan1Page(),
+    },
+    // Di dalam list menuItems di dashboard.dart
+    {
+      "title": "Pertemuan 2",
+      "icon": Icons.auto_stories,
+      "color": Colors.teal,
+      "page": const Pertemuan2Page(), // Cek tulisan ini
+    },
+    {
+      "title": "Pertemuan 3",
+      "icon": Icons.auto_stories,
+      "color": Colors.indigo,
+      "page": const Pertemuan3Page(), // Cek tulisan ini
+    },
+    {
+      "title": "Pertemuan 4",
+      "icon": Icons.auto_stories,
+      "color": Colors.pink,
+      "page": Pertemuan4Page(),
+    },
     {
       "title": "Pertemuan 5",
       "icon": Icons.auto_stories,
