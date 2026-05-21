@@ -8,6 +8,7 @@ import 'package:flutter_application_1/pertemuan/pertemuan5.dart';
 import 'package:flutter_application_1/pertemuan/pertemuan6.dart'; // CheckboxPage
 import 'package:flutter_application_1/pertemuan/pertemuan7.dart'; // RadioButtonPage
 import 'package:flutter_application_1/pertemuan/pertemuan8.dart'; // AutocompleteSpinnerPage
+import 'package:flutter_application_1/pertemuan/pertemuan9.dart';
 
 class DashboardPage extends StatelessWidget {
   final List<Map<String, dynamic>> menuItems = [
@@ -59,6 +60,13 @@ class DashboardPage extends StatelessWidget {
       "icon": Icons.auto_stories,
       "color": Colors.purple,
       "page": AutocompleteSpinnerPage(),
+    },
+    {
+      "title": "Pertemuan 9",
+      "icon": Icons.auto_stories,
+      "color":
+          Colors.teal, // Warnanya bebas, gua kasih contoh teal (hijau kebiruan)
+      "page": const Pertemuan9Page(),
     },
   ];
 
